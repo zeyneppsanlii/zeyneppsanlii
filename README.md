@@ -73,16 +73,17 @@ I'm a full stack developer with 4+ years of experience, strongest on the **Node.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zeyneppsanlii&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeyneppsanlii&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most used languages" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zeyneppsanlii&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zeyneppsanlii&theme=tokyo-night&hide_border=true" alt="activity graph" />
 </p>
 
 ## 🐍 Contribution Snake
